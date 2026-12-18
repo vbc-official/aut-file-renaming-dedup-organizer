@@ -1,0 +1,17 @@
+{
+  "name": "aut-file-renaming-dedup-organizer",
+  "displayName": "Safe Bulk File Renaming, Hash Deduplication, and Folder Archival (Đổi tên file hàng loạt an toàn, lọc trùng theo Hash và lưu trữ thư mục)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aut-file-renaming-dedup-organizer",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Safe Bulk File Renaming, Hash Deduplication, and Folder Archival | Đổi tên file hàng loạt an toàn, lọc trùng theo Hash và lưu trữ thư mục - Thực hiện đổi tên file hàng loạt không xung",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply aut-file-renaming-dedup-organizer (Đổi tên file hàng loạt an toàn, lọc trùng theo Hash và lưu trữ thư mục) to my current task",
+    "Validate inputs and checklist for aut-file-renaming-dedup-organizer"
+  ]
+}
